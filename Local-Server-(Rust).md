@@ -68,12 +68,19 @@ Argument must be an array, even if only adding one.
 proxy.add_tasks({'to_add': [{'title': "wash dishes"}]})
 
 # add a task titled "train intern" with a description
-proxy.add_tasks({'to_add': [{'title': "train intern", 'desc': "the new intern, joel, needs to be trained on how to work the register."}]})
+proxy.add_tasks({'to_add': [{
+  'title': "train intern",
+  'desc': "the new intern, joel, needs to be trained on how to work the register.",
+}]})
 
 # add a task titled "write budget" that must be completed by November 21, 2006 at 4:30pm
-proxy.add_tasks({'to_add': [{'title': "write budget", 'deadline': datetime.strptime("21/11/06 16:30", "%d/%m/%y %H:%M")}]})
+proxy.add_tasks({'to_add': [{
+  'title': "write budget",
+  'deadline': datetime.strptime("21/11/06 16:30", "%d/%m/%y %H:%M"),
+}]})
 
-# add two tasks titled "buy shelves" and "buy products", then add a task titled "stock shelves" dependent on both
+# add two tasks titled "buy shelves" and "buy products",
+# then add a task titled "stock shelves" dependent on both
 ids = proxy.add_tasks({'to_add': [{'title': "buy shelves"}, {'title': "buy products"}]})
 proxy.add_tasks({'to_add': [{'title': "stock shelves", 'awaiting': ids}]})
 ```
