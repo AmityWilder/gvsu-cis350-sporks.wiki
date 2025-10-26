@@ -48,7 +48,7 @@ def add_users(p: {'to_add': list[{'name': str}]}) -> list[UserId];
 
 ### Description
 
-Insert one or more users into the user table.
+Insert one or more users into the user table. Returns the generated IDs of the newly created users in the order they were provided.
 
 Argument must be an array, even if only adding one.
 
@@ -77,7 +77,7 @@ def add_tasks(p: {'to_add': list[{
 
 ### Description
 
-Insert one or more tasks into the user table.
+Insert one or more tasks into the user table. Returns the generated IDs of the newly created tasks in the order they were provided.
 
 Argument must be an array, even if only adding one.
 
