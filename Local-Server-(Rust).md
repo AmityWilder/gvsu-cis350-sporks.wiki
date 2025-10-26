@@ -104,3 +104,5 @@ proxy.add_tasks({'to_add': [{
 ids = proxy.add_tasks({'to_add': [{'title': "buy shelves"}, {'title': "buy products"}]})
 proxy.add_tasks({'to_add': [{'title': "stock shelves", 'awaiting': ids}]})
 ```
+
+**See also:** [`datetime`](https://docs.python.org/3/library/datetime.html)
