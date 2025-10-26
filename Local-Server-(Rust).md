@@ -20,36 +20,52 @@ The server also has commands that can be run using `xml-rpc`. The following is a
 **Note:** `proxy` is a placeholder for whatever you named the return of `xmlrpc.client.ServerProxy("http://127.0.0.1:8080")`.
 
 ## `quit`
+
+### Syntax
+
 ```py
 def quit(p: {}) -> None;
 ```
 
+### Description
+
 Close the server after completing all ongoing tasks.
 
 ### Examples
+
 ```py
 # request server close
 proxy.quit({})
 ```
 
 ## `add_users`
+
+### Syntax
+
 ```py
 def add_users(p: {'to_add': list[{'name': str}]}) -> list[UserId];
 ```
 
+### Description
+
 Insert one or more users into the user table.
+
 Argument must be an array, even if only adding one.
 
 ### Examples
+
 ```py
 # add a single user named "bob"
 proxy.add_users({'to_add': [{'name': "bob"}]})
 
 # add a user named "tom" and a user named "sally"
-proxy.add_users({'to_add': [{'name': "tom"}, {name: "sally"}]})
+proxy.add_users({'to_add': [{'name': "tom"}, {'name': "sally"}]})
 ```
 
 ## `add_tasks`
+
+### Syntax
+
 ```py
 def add_tasks(p: {'to_add': list[{
   'title': str,
@@ -59,10 +75,14 @@ def add_tasks(p: {'to_add': list[{
 }]}) -> list[TaskId];
 ```
 
+### Description
+
 Insert one or more tasks into the user table.
+
 Argument must be an array, even if only adding one.
 
 ### Examples
+
 ```py
 # add a single task titled "wash dishes"
 proxy.add_tasks({'to_add': [{'title': "wash dishes"}]})
