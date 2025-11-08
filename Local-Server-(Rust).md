@@ -21,7 +21,7 @@ The server also has commands that can be run using `xml-rpc`. The following is a
 
 ## List
 
-- [`add_rules`](#add_rules)
+- [`add_rules`](#add_rules) &mdash; *not yet implemented*
 - [`add_slots`](#add_slots)
 - [`add_tasks`](#add_tasks)
 - [`add_users`](#add_users)
