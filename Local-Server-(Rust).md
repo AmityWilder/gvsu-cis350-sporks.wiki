@@ -22,7 +22,7 @@ The server also has commands that can be run using `xml-rpc`. The following is a
 ## List
 
 - [`add_rules`](#add_rules)
-- [`add_slots`](#add_slots) &mdash; *not yet implemented*
+- [`add_slots`](#add_slots)
 - [`add_tasks`](#add_tasks)
 - [`add_users`](#add_users)
 - [`get_rules`](#get_rules) &mdash; *not yet implemented*
@@ -57,8 +57,6 @@ def add_rules(p: {'to_add': dict[
 Add one or more availability rules to one or more users, returning a list of any IDs that failed to be modified (ex: user with that ID did not exist).
 
 ## `add_slots`
-
-**! To be implemented !**
 
 ### Syntax
 
