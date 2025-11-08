@@ -21,7 +21,6 @@ The server also has commands that can be run using `xml-rpc`. The following is a
 
 ## List
 
-- [`quit`](#quit)
 - [`add_rules`](#add_rules)
 - [`add_slots`](#add_slots) &mdash; *not yet implemented*
 - [`add_tasks`](#add_tasks)
@@ -34,25 +33,7 @@ The server also has commands that can be run using `xml-rpc`. The following is a
 - [`pop_slots`](#pop_slots) &mdash; *not yet implemented*
 - [`pop_tasks`](#pop_tasks) &mdash; *not yet implemented*
 - [`pop_users`](#pop_users) &mdash; *not yet implemented*
-
-## `quit`
-
-### Syntax
-
-```py
-def quit(p: {}) -> None;
-```
-
-### Description
-
-Close the server after completing all ongoing tasks.
-
-### Examples
-
-```py
-# request server close
-proxy.quit({})
-```
+- [`quit`](#quit)
 
 ## `add_rules`
 
@@ -298,3 +279,22 @@ Removes users by ID, returning a list of any IDs that failed to be removed (ex: 
 If all requested removals were successful, the list will be empty.
 
 Argument must be an array, even if only adding one.
+
+## `quit`
+
+### Syntax
+
+```py
+def quit(p: {}) -> None;
+```
+
+### Description
+
+Close the server after completing all ongoing tasks.
+
+### Examples
+
+```py
+# request server close
+proxy.quit({})
+```
